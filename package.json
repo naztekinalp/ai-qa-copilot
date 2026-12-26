@@ -1,0 +1,8 @@
+{
+  "name": "ai-qa-copilot",
+  "version": "1.0.0",
+  "description": "Conversational AI QA assistant for test design, risk analysis and quality decisions",
+  "scripts": {
+    "examples": "node examples/run-examples.js"
+  }
+}
