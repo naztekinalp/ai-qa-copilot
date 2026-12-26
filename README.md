@@ -1,26 +1,71 @@
 # AI QA Copilot
 
-A conversational quality assistant that helps you design tests, assess risk, and make better quality decisions.
+> Your always-available senior QA partner.
 
-## Capabilities
-- Generate test cases from user stories
-- Risk analysis of a feature or release
-- Suggest missing edge cases
-- Explain why a test failed
-- Recommend automation priority
-- Draft release notes from quality data
+![AI QA Copilot](https://img.shields.io/badge/AI-Claude%20%7C%20GPT-purple)
+![Status](https://img.shields.io/badge/status-active-brightgreen)
 
-## Example Conversations
-See `/examples` for real dialogue samples.
-
-## Prompt Library
-All system prompts are in `/prompts` so you can use them in Claude, ChatGPT, or your own agent.
-
-## Roadmap
-- [ ] Web chat interface
-- [ ] Integration with Jira / GitHub Issues
-- [ ] Memory of previous decisions
-- [ ] Codebase-aware suggestions (via Claude Code / Copilot)
+**AI QA Copilot** is a conversational quality assistant that helps you design tests, assess risk, prioritize automation, and make better quality decisions — in natural language.
 
 ---
-*Your always-available senior QA partner.*
+
+## What you can ask it
+
+- “Generate test cases for this user story”
+- “What are the biggest risks in this feature?”
+- “Which modules should we automate first?”
+- “Explain this failing test and suggest a fix”
+- “Draft a release quality summary”
+- “What edge cases am I missing?”
+
+## Why it exists
+
+Senior QA thinking is expensive and not always available. AI QA Copilot brings that thinking to every feature, every release, and every team member.
+
+## Core Capabilities
+
+- Test case generation (Gherkin + table)
+- Risk analysis with business impact
+- Automation prioritization
+- Failure explanation & debugging hints
+- Release readiness commentary
+- Structured, actionable output
+
+## Example
+
+**You:** We're shipping a payment retry feature. What should we test?
+
+**Copilot:**
+- Duplicate charge scenarios (critical)
+- Idempotency under concurrent retries
+- Partial failure recovery
+- Retry storm under load
+- Suggested Gherkin scenarios + automation tags
+
+See more examples in the `/examples` folder.
+
+## Prompt Library
+
+All system prompts are included so you can use them directly in:
+- Claude
+- ChatGPT
+- Your own agent
+- Claude Code / Copilot workflows
+
+## Roadmap
+
+- [ ] Web chat interface
+- [ ] Jira / Linear / GitHub Issues integration
+- [ ] Memory of past decisions
+- [ ] Codebase-aware suggestions
+- [ ] Team shared knowledge base
+
+## Who it's for
+
+- QA Leads who want to scale their thinking
+- Developers who want better test coverage without a full QA team
+- Teams adopting AI-assisted quality practices
+
+---
+
+**Created by Naz Tekinalp** — Building practical AI tools for quality engineering.
