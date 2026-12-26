@@ -4,6 +4,7 @@
 
 ![AI QA Copilot](https://img.shields.io/badge/AI-Claude%20%7C%20GPT-purple)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
 ![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
 
 **AI QA Copilot** is a conversational quality assistant that helps you design tests, assess risk, prioritize automation, and make better quality decisions — in natural language.
@@ -11,6 +12,10 @@
 Built for teams that use **Claude Code**, ChatGPT, or any LLM in their daily QA workflow.
 
 ---
+
+## Screenshots
+
+![Chat Interface](screenshots/chat-example.svg)
 
 ![Interface](screenshots/chat.svg)
 
@@ -24,6 +29,25 @@ Built for teams that use **Claude Code**, ChatGPT, or any LLM in their daily QA 
 - “Explain this failing test and suggest a fix”
 - “Draft a release quality summary”
 - “What edge cases am I missing?”
+
+## Example Conversation
+
+**You:** Generate test cases for a login feature with account lockout after 5 failed attempts.
+
+**Copilot:**
+```gherkin
+Feature: Login with lockout
+  Scenario: Successful login
+    Given valid credentials
+    When user submits the form
+    Then dashboard is displayed
+
+  Scenario: Lockout after 5 failures
+    Given 5 consecutive failed attempts
+    When user tries again
+    Then account is locked for 15 minutes
+```
+Plus risk tags, priority, and automation suggestions.
 
 ## Why it exists
 

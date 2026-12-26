@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550">
+  <rect width="1000" height="550" fill="#0f172a"/>
+  <rect x="40" y="40" width="920" height="470" rx="12" fill="#1e293b"/>
+  <text x="70" y="80" font-family="system-ui" font-size="20" font-weight="600" fill="#f8fafc">AI QA Copilot</text>
+  <rect x="70" y="110" width="500" height="70" rx="8" fill="#334155"/>
+  <text x="90" y="150" font-family="system-ui" font-size="14" fill="#cbd5e1">Generate test cases for login with lockout</text>
+  <rect x="70" y="200" width="700" height="200" rx="8" fill="#1e293b" stroke="#475569"/>
+  <text x="90" y="240" font-family="system-ui" font-size="14" fill="#86efac">Given valid credentials</text>
+  <text x="90" y="270" font-family="system-ui" font-size="14" fill="#86efac">When user enters correct password</text>
+  <text x="90" y="300" font-family="system-ui" font-size="14" fill="#86efac">Then login succeeds</text>
+  <text x="90" y="340" font-family="system-ui" font-size="14" fill="#fca5a5">+ 5 more scenarios (negative, edge, security)</text>
+</svg>
