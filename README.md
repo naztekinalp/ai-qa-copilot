@@ -4,8 +4,11 @@
 
 ![AI QA Copilot](https://img.shields.io/badge/AI-Claude%20%7C%20GPT-purple)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
+![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
 
 **AI QA Copilot** is a conversational quality assistant that helps you design tests, assess risk, prioritize automation, and make better quality decisions — in natural language.
+
+Built for teams that use **Claude Code**, ChatGPT, or any LLM in their daily QA workflow.
 
 ---
 
@@ -31,26 +34,29 @@ Senior QA thinking is expensive and not always available. AI QA Copilot brings t
 - Release readiness commentary
 - Structured, actionable output
 
-## Example
+## Using with Claude Code
 
-**You:** We're shipping a payment retry feature. What should we test?
+1. Copy a prompt from `/prompts`
+2. Paste it into Claude Code (or any Claude chat)
+3. Add your user story, diff, or failing test
+4. Get structured, ready-to-use output
 
-**Copilot:**
-- Duplicate charge scenarios (critical)
-- Idempotency under concurrent retries
-- Partial failure recovery
-- Retry storm under load
-- Suggested Gherkin scenarios + automation tags
-
-See more examples in the `/examples` folder.
+Works especially well alongside Playwright and TypeScript projects.
 
 ## Prompt Library
 
 All system prompts are included so you can use them directly in:
-- Claude
+- Claude / Claude Code
 - ChatGPT
 - Your own agent
-- Claude Code / Copilot workflows
+- CI or review workflows
+
+See `/prompts` for ready-to-copy templates.
+
+## Examples
+
+- `examples/risk-analysis.md` — Payment method risks
+- More in `/examples`
 
 ## Roadmap
 
@@ -64,7 +70,7 @@ All system prompts are included so you can use them directly in:
 
 - QA Leads who want to scale their thinking
 - Developers who want better test coverage without a full QA team
-- Teams adopting AI-assisted quality practices
+- Teams adopting AI-assisted quality practices (especially with Claude Code)
 
 ---
 
