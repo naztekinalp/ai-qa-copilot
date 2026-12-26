@@ -12,6 +12,10 @@ Built for teams that use **Claude Code**, ChatGPT, or any LLM in their daily QA 
 
 ---
 
+![Interface](screenshots/chat.svg)
+
+---
+
 ## What you can ask it
 
 - “Generate test cases for this user story”
